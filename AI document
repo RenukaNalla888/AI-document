@@ -1,0 +1,106 @@
+**When, Where, Why, and How AI**
+- **When:** AI began in the 1950s, with the term “artificial intelligence” coined at the 1956 Dartmouth Workshop. Key milestones followed in the 1960s–2010s, evolving from symbolic logic to machine learning and deep learning.
+- **Where:** The field started in the USA at institutions like Dartmouth, MIT, Stanford, and Carnegie Mellon, and is now global.
+- **Why:** AI was created to automate tasks requiring intelligence, solve complex problems, process large data, and explore the nature of intelligence.
+- **How:** Early AI used rules and logic. Modern AI uses machine learning and neural networks, learning from data to make predictions, recognize patterns, and adapt to new information.
+
+
+**How, Where, When, and Why OpenAI**
+
+- **When:** OpenAI was founded in December 2015.
+- **Where:** It was established in San Francisco, California, USA.
+- **Why:** OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. It was created to advance digital intelligence in a way that is safe, transparent, and widely beneficial, addressing concerns about the risks and concentration of power in AI development.
+- **How:** OpenAI started as a non-profit research organization, bringing together leading AI researchers and significant funding. It publishes research, develops AI models (like GPT and DALL·E), and collaboratesßwith the global community to promote safe and responsible AI.
+
+
+**How, Where, When, and Why Claude AI**
+
+- **When:** Claude AI was launched in March 2023.
+- **Where:** It was developed by Anthropic, a San Francisco-based AI research company in the USA.
+- **Why:** Anthropic created Claude AI to build safer, more steerable, and more reliable AI assistants. The goal was to address concerns about AI safety, transparency, and alignment with human values.
+- **How:** Claude AI is based on Anthropic’s research into “Constitutional AI,” which uses a set of guiding principles to make the AI’s behavior safer and more understandable. The system is trained on large-scale data and designed to be helpful, harmless, and honest.
+**Who Started Anthropic Research Company**
+Anthropic was founded in 2021 by 7 former OpenAI researchers, including siblings Dario Amodei and Daniela Amodei (former saftey and policy VP). The founding team also included other prominent AI researchers who left OpenAI to focus on building safer and more reliable artificial intelligence systems.
+
+Constitutional AI is a training method developed by Anthropic to make AI systems helpful, harmless, and honest — guided by a set of explicit written principles (a "constitution"- essentially a document of rules and values that guides how the AI should behave) rather than purely human feedback on every output.
+Principles cover:
+They address things like:       8
+Avoid helping with anything harmful, dangerous, or deceptive
+Be honest and don't manipulate the user
+Respect human autonomy and dignity
+Prefer responses that are helpful to society broadly, not just the individual asking
+Don't assist with actions that could cause large-scale harm
+
+
+
+How AI architecture Developed:
+1. Early symbolic API:
+System used if then rules to mimic human reasoning
+2. Machine learning:
+Shift from hard-coded rules to learning from data.
+Algorithms like decision trees, linear regression, and clustering.
+Architecture: input data → feature extraction → model training → prediction.
+3. Neural networks and deep learning
+Inspirted by brain's structure nurons
+modern architecture input layer -> hidden layer --> output layer
+Succeeded reason: it can learn complex patterns from raw data
+4. Modern AI systems:
+Hybrid architecture combines models, data pipelines and deployment layers
+Common components:
+Data ingestion and preprocessing
+Model training and validation
+Inference / prediction service
+Monitoring and feedback loop
+Why this matters: it enables AI to scale, improve over time, and integrate into real systems
+
+
+**Different Types of Claude (Detailed Explanation in Simple Terms)**
+
+Claude is like a student that has evolved over time. Anthropic has created different versions of Claude, each getting smarter and better. Think of it like upgrading your phone—newer versions are usually smarter, faster, or both.
+
+**1. Claude 1 & Claude 2 (The Early Versions)**
+- **Claude 1** (Released 2022) - The first version. Like a high school student—knows the basics but struggles with complex problems.
+- **Claude 2** (Released 2023) - Better than Claude 1. Like a college student—can handle harder questions and gives more thoughtful answers.
+
+**2. Claude 3 Family (The Modern Versions - Released March 2024)**
+Think of Claude 3 like having three employees with different skills for your office:
+
+- **Claude 3 Opus** - The "Expert Specialist"
+  - Most powerful and intelligent.
+  - Can handle complex, difficult tasks like writing detailed reports, solving hard math problems, or analyzing complicated documents.
+  - Takes a bit longer to respond because it's doing deep thinking.
+  - Best for: When you need the smartest answer, and speed doesn't matter.
+
+- **Claude 3 Sonnet** - The "All-Rounder"
+  - Balanced in speed and intelligence (like a Swiss Army knife).
+  - Good at most tasks—not the fastest, but not the slowest either.
+  - Gives smart answers reasonably quickly.
+  - Best for: Most everyday use—writing emails, answering questions, creating content.
+
+- **Claude 3 Haiku** - The "Quick Runner"
+  - The fastest version, but less powerful than the others.
+  - Like having someone quickly answer your questions without overthinking.
+  - Good for simple, straightforward tasks.
+  - Best for: When you need fast answers to simple questions and don't need deep analysis.
+
+**3. Claude 3.5 Family (The Improved Versions - Released June 2024)**
+These are upgraded versions of Claude 3—they're smarter versions of the same models:
+
+- **Claude 3.5 Sonnet** - An improved "All-Rounder"
+  - Faster and smarter than Claude 3 Sonnet.
+  - Combines the best of both worlds—better quality answers AND quicker responses.
+  - Best for: Most people use this version because it's reliable and balanced.
+
+- **Claude 3.5 Haiku** - An improved "Quick Runner"
+  - Faster AND smarter than Claude 3 Haiku.
+  - Still quick but gives better answers.
+  - Best for: Quick tasks that need decent quality answers.
+
+**Simple Analogy:**
+Imagine you're hiring someone to do different jobs:
+- **Opus** = Hiring a PhD expert (smartest, but takes time)
+- **Sonnet** = Hiring a college-educated person (smart and reasonably fast)
+- **Haiku** = Hiring an experienced high school graduate (quick but good enough for simple tasks)
+
+**Why Multiple Versions?**
+Different tasks need different strengths. If you just need to sort emails, you don't need the most powerful AI (it's overkill). But if you're writing a research paper, you want the smartest one. Claude comes in different versions so you can pick the right tool for the job—saving time and resources.
