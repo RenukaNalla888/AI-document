@@ -1,0 +1,147 @@
+
+<style>
+.upd { display: flex; gap: 12px; margin-bottom: 14px; align-items: flex-start; }
+.badge { flex-shrink: 0; font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 20px; margin-top: 2px; }
+.badge-green { background: #EAF3DE; color: #3B6D11; }
+.badge-amber { background: #FAEEDA; color: #633806; }
+.badge-red   { background: #FCEBEB; color: #A32D2D; }
+.badge-blue  { background: #E6F1FB; color: #0C447C; }
+@media (prefers-color-scheme: dark) {
+  .badge-green { background: #173404; color: #C0DD97; }
+  .badge-amber { background: #412402; color: #FAC775; }
+  .badge-red   { background: #501313; color: #F7C1C1; }
+  .badge-blue  { background: #042C53; color: #B5D4F4; }
+}
+.upd-body { font-size: 13px; color: var(--color-text-secondary); line-height: 1.55; }
+.upd-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 3px; }
+.old { text-decoration: line-through; opacity: .55; }
+.divider { border: none; border-top: 0.5px solid var(--color-border-tertiary); margin: 18px 0; }
+.section-hd { font-size: 12px; font-weight: 500; letter-spacing: .07em; color: var(--color-text-secondary); text-transform: uppercase; margin: 20px 0 10px; }
+</style>
+
+<div style="font-size: 18px; font-weight: 500; color: var(--color-text-primary); padding: 4px 0 2px;">What's changed since Jan 2024</div>
+<div style="font-size: 13px; color: var(--color-text-secondary); margin-bottom: 18px;">Video topic-by-topic, updated to April 2026</div>
+
+<div class="section-hd">Still accurate ✓</div>
+
+<div class="upd">
+  <span class="badge badge-green">Still true</span>
+  <div>
+    <div class="upd-title">The core LLM mechanic</div>
+    <div class="upd-body">Transformers, token prediction, backpropagation, RLHF — the underlying architecture described in the video remains accurate. What changed is the scale: models now run to trillions of parameters and context windows have expanded from ~8K tokens to 1M+ tokens in models like Qwen3.5.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-green">Still true</span>
+  <div>
+    <div class="upd-title">Human + AI collaboration is the winning combo</div>
+    <div class="upd-body">Still the consensus. Even with autonomous agents, human oversight remains essential. IBM, Anthropic, and others all emphasize "human-in-the-loop" as AI takes on more autonomy — not less.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-green">Still true</span>
+  <div>
+    <div class="upd-title">Mindset matters (denial vs panic vs balanced)</div>
+    <div class="upd-body">The spectrum the video describes is still the right frame. The urgency has increased — AI adoption is no longer optional for most industries — but the recommended "balanced positive" mindset remains the practical advice.</div>
+  </div>
+</div>
+
+<hr class="divider"/>
+<div class="section-hd">Evolved significantly ↗</div>
+
+<div class="upd">
+  <span class="badge badge-amber">Evolved</span>
+  <div>
+    <div class="upd-title">Model landscape: "Wild West" → structured competition</div>
+    <div class="upd-body">The video called it the Wild West, which was accurate in Jan 2024. By 2026 there are clear tiers: GPT-5/5.2 (OpenAI), Gemini 3 Pro (Google), Claude Opus 4.6 (Anthropic), DeepSeek-R2, and Llama 4 (Meta open-source). The competition is intense but the players are well-defined. Open-source models have also closed the gap with proprietary ones dramatically.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-amber">Evolved</span>
+  <div>
+    <div class="upd-title">Multimodal went from emerging → mainstream</div>
+    <div class="upd-body">The video listed text-to-image, image-to-text etc. as separate model types. By 2026 most frontier models are natively multimodal — text, images, audio, and video in a single model. GPT-4o, Gemini 3, and Claude handle all modalities in one conversation without switching tools.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-amber">Evolved</span>
+  <div>
+    <div class="upd-title">Prompt engineering: still essential, but more structured</div>
+    <div class="upd-body">The video called it "as essential as reading and writing" — that's still true. But the field has matured from artisan trial-and-error into a systematic discipline closer to systems engineering: versioned prompt libraries, CTCO frameworks (Context, Task, Constraints, Output), and multi-agent prompt orchestration. AI can now help write its own prompts too.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-amber">Evolved</span>
+  <div>
+    <div class="upd-title">Hallucination rates improving — but still present</div>
+    <div class="upd-body">The video warned about hallucinations. Good news: rates have dropped from ~35–45% (2024) to an estimated 10–20% by 2026 best models. Bad news: they still exist and are still dangerous in high-stakes contexts. Human verification is still required.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-amber">Evolved</span>
+  <div>
+    <div class="upd-title">Autonomous agents: "next frontier" → happening now</div>
+    <div class="upd-body">The video described agents as a future concept. As of 2026 they are in production. Claude Code, OpenAI Operator, and similar tools autonomously write and run code, browse the web, and manage workflows. 57% of organizations already have AI agents deployed, per LangChain's 2025 report. 2025 was called "the year of the agent"; 2026 is when multi-agent systems go into production at scale.</div>
+  </div>
+</div>
+
+<hr class="divider"/>
+<div class="section-hd">Needs updating ✗</div>
+
+<div class="upd">
+  <span class="badge badge-red">Outdated</span>
+  <div>
+    <div class="upd-title"><span class="old">GPT-3.5 vs GPT-4 as the main comparison</span></div>
+    <div class="upd-body">The video used GPT-3.5 vs GPT-4 to illustrate quality tiers. The current equivalent is GPT-4o / GPT-4.1 (mid-tier fast) vs GPT-5 / o3 (frontier reasoning). Similarly Claude 3 Haiku vs Claude Opus 4.6 on Anthropic's side.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-red">Outdated</span>
+  <div>
+    <div class="upd-title"><span class="old">"Models are mostly frozen after training"</span></div>
+    <div class="upd-body">The video said models are frozen after training with only fine-tuning possible. By 2026 continuous learning, memory systems, and persistent context (long-term memory across sessions) are increasingly standard features. Some models can learn from interactions over time.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-red">Outdated</span>
+  <div>
+    <div class="upd-title"><span class="old">Text-to-video as a distant possibility</span></div>
+    <div class="upd-body">The video speculated about future "infinite movie series" generated on demand. Text-to-video (Sora, Runway, Kling) is now a mature product category. AI-generated video is commercially available and widely used for marketing, entertainment, and education.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-red">Outdated</span>
+  <div>
+    <div class="upd-title"><span class="old">Agents as a "next frontier" concept</span></div>
+    <div class="upd-body">What was theoretical in 2024 is now the dominant paradigm. Agent protocols like MCP (Anthropic), A2A (Google), and ACP (IBM) are live standards. The question has shifted from "will agents work?" to "how do we govern and orchestrate them at scale?"</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-blue">New topic (not in video)</span>
+  <div>
+    <div class="upd-title">Reasoning models — a new category</div>
+    <div class="upd-body">The video didn't mention reasoning models. Since 2024, OpenAI's o1/o3 and DeepSeek-R1 introduced a separate class of models that "think" step by step before answering (chain-of-thought at inference time). These are now a distinct category from standard LLMs and change how you prompt them.</div>
+  </div>
+</div>
+
+<div class="upd">
+  <span class="badge badge-blue">New topic (not in video)</span>
+  <div>
+    <div class="upd-title">AI governance, safety & regulation</div>
+    <div class="upd-body">The video touched on risks briefly. By 2026 AI governance is a full discipline: EU AI Act in force, prompt injection attacks, model auditing, data residency requirements, and enterprise compliance are all mainstream concerns that any organization deploying AI must address.</div>
+  </div>
+</div>
+
+<div style="margin-top: 20px; padding: 12px 14px; border-radius: 8px; background: var(--color-background-secondary); font-size: 13px; color: var(--color-text-secondary); line-height: 1.6;">
+  <strong style="color: var(--color-text-primary); font-weight: 500;">Bottom line:</strong> The video's fundamentals (how LLMs work, human+AI collaboration, prompt engineering, mindset) are still solid and worth watching. What's changed most is pace — things the video described as "next frontier" or "future" have already arrived.
+</div>
