@@ -1,0 +1,163 @@
+
+<style>
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; padding: 1rem 0; }
+  .card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1rem 0.875rem; cursor: pointer; transition: border-color 0.15s, transform 0.1s; }
+  .card:hover { border-color: var(--color-border-secondary); transform: translateY(-1px); }
+  .icon { width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; }
+  .icon svg { width: 18px; height: 18px; }
+  .card h3 { font-size: 13px; font-weight: 500; margin: 0 0 6px; color: var(--color-text-primary); }
+  .card p { font-size: 12px; color: var(--color-text-secondary); margin: 0 0 10px; line-height: 1.5; }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+  .tag { font-size: 11px; padding: 2px 7px; border-radius: 20px; font-weight: 400; }
+  .section-label { font-size: 11px; font-weight: 500; letter-spacing: 0.06em; color: var(--color-text-tertiary); text-transform: uppercase; margin: 1.5rem 0 0.5rem; }
+</style>
+
+<h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">AI Agent learning roadmap organized into topic cards</h2>
+
+<div class="section-label">Core foundation</div>
+<div class="grid">
+
+  <div class="card" onclick="sendPrompt('Explain Python and APIs for AI agents in more detail')">
+    <div class="icon" style="background:#E6F1FB">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="1.8" stroke-linecap="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+    </div>
+    <h3>Foundations</h3>
+    <p>Python, REST APIs, JSON data formats</p>
+    <div class="tags">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">Python</span>
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">REST APIs</span>
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">JSON</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="sendPrompt('Explain LLM concepts like tokens, context windows, and temperature')">
+    <div class="icon" style="background:#EEEDFE">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#534AB7" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+    </div>
+    <h3>LLM concepts</h3>
+    <p>Tokens, context windows, prompt engineering, tool use</p>
+    <div class="tags">
+      <span class="tag" style="background:#EEEDFE;color:#534AB7">Prompting</span>
+      <span class="tag" style="background:#EEEDFE;color:#534AB7">Tool use</span>
+      <span class="tag" style="background:#EEEDFE;color:#534AB7">Structured output</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="sendPrompt('Explain agent architecture: ReAct pattern, planning, memory')">
+    <div class="icon" style="background:#E1F5EE">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+    </div>
+    <h3>Agent architecture</h3>
+    <p>ReAct pattern, agentic loops, planning, memory types</p>
+    <div class="tags">
+      <span class="tag" style="background:#E1F5EE;color:#0F6E56">ReAct</span>
+      <span class="tag" style="background:#E1F5EE;color:#0F6E56">Planning</span>
+      <span class="tag" style="background:#E1F5EE;color:#0F6E56">Memory</span>
+    </div>
+  </div>
+
+</div>
+
+<div class="section-label">Building capabilities</div>
+<div class="grid">
+
+  <div class="card" onclick="sendPrompt('What tools should an AI agent have and how do I build them?')">
+    <div class="icon" style="background:#FAEEDA">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#854F0B" stroke-width="1.8" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+    </div>
+    <h3>Tools & tool use</h3>
+    <p>Writing functions, MCP protocol, error handling</p>
+    <div class="tags">
+      <span class="tag" style="background:#FAEEDA;color:#854F0B">Functions</span>
+      <span class="tag" style="background:#FAEEDA;color:#854F0B">MCP</span>
+      <span class="tag" style="background:#FAEEDA;color:#854F0B">Error handling</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="sendPrompt('How does RAG and vector databases work for AI agents?')">
+    <div class="icon" style="background:#EAF3DE">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#3B6D11" stroke-width="1.8" stroke-linecap="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+    </div>
+    <h3>Memory & RAG</h3>
+    <p>Vector DBs, embeddings, retrieval-augmented generation</p>
+    <div class="tags">
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Embeddings</span>
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">Pinecone</span>
+      <span class="tag" style="background:#EAF3DE;color:#3B6D11">RAG</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="sendPrompt('What are the main agent orchestration frameworks like LangChain, LlamaIndex?')">
+    <div class="icon" style="background:#FBEAF0">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#993556" stroke-width="1.8" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+    </div>
+    <h3>Orchestration</h3>
+    <p>LangChain, LlamaIndex, CrewAI, AutoGen</p>
+    <div class="tags">
+      <span class="tag" style="background:#FBEAF0;color:#993556">LangChain</span>
+      <span class="tag" style="background:#FBEAF0;color:#993556">LlamaIndex</span>
+      <span class="tag" style="background:#FBEAF0;color:#993556">CrewAI</span>
+    </div>
+  </div>
+
+</div>
+
+<div class="section-label">Advanced & production</div>
+<div class="grid">
+
+  <div class="card" onclick="sendPrompt('How do multi-agent systems work with supervisor patterns?')">
+    <div class="icon" style="background:#FAECE7">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#993C1D" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4M12 11l-5 6M12 11l5 6"/></svg>
+    </div>
+    <h3>Multi-agent systems</h3>
+    <p>Agent roles, supervisor patterns, inter-agent communication</p>
+    <div class="tags">
+      <span class="tag" style="background:#FAECE7;color:#993C1D">Supervisor</span>
+      <span class="tag" style="background:#FAECE7;color:#993C1D">Delegation</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="sendPrompt('How do I evaluate and ensure reliability of AI agents?')">
+    <div class="icon" style="background:#E6F1FB">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#185FA5" stroke-width="1.8" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+    </div>
+    <h3>Evaluation & reliability</h3>
+    <p>Evals, guardrails, logging, tracing, retries</p>
+    <div class="tags">
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">Guardrails</span>
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">LangSmith</span>
+      <span class="tag" style="background:#E6F1FB;color:#185FA5">Tracing</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="sendPrompt('How do I deploy an AI agent using FastAPI and Docker?')">
+    <div class="icon" style="background:#E1F5EE">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#0F6E56" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+    </div>
+    <h3>Deployment</h3>
+    <p>FastAPI, Docker, async tasks, cost & latency management</p>
+    <div class="tags">
+      <span class="tag" style="background:#E1F5EE;color:#0F6E56">FastAPI</span>
+      <span class="tag" style="background:#E1F5EE;color:#0F6E56">Docker</span>
+      <span class="tag" style="background:#E1F5EE;color:#0F6E56">Async</span>
+    </div>
+  </div>
+
+  <div class="card" onclick="sendPrompt('What are the key security concerns when building AI agents?')">
+    <div class="icon" style="background:#FCEBEB">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#A32D2D" stroke-width="1.8" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    </div>
+    <h3>Security & safety</h3>
+    <p>Prompt injection, least privilege, human-in-the-loop</p>
+    <div class="tags">
+      <span class="tag" style="background:#FCEBEB;color:#A32D2D">Prompt injection</span>
+      <span class="tag" style="background:#FCEBEB;color:#A32D2D">HITL</span>
+    </div>
+  </div>
+
+</div>
+
+<div style="margin-top:1.5rem;padding:0.875rem 1rem;background:var(--color-background-secondary);border-radius:var(--border-radius-lg);font-size:13px;color:var(--color-text-secondary);line-height:1.6">
+  <span style="font-weight:500;color:var(--color-text-primary)">Suggested order:</span>
+  Foundations → LLM concepts → Agent architecture → Tools → Build a ReAct agent from scratch → Memory / RAG → Orchestration framework → Deploy
+</div>
