@@ -1,0 +1,23 @@
+**What** — Large Language Model means exactly that. "Large" refers to billions (or trillions) of parameters — the numerical weights the model learned during training. "Language" means it works with text as its primary medium. "Model" means it's a mathematical system that takes input and produces output. Put simply: it's a very powerful pattern-recognition machine that has read an enormous portion of human writing and learned to generate coherent, contextual responses.
+
+**Why** LLMs matter is that they broke a wall that existed for decades in AI. Previously, you had to hand-craft rules for every task. LLMs are generalists — the same model can write poetry, debug code, explain quantum physics, or draft a legal email, without being specially programmed for any of them.
+
+**When** the modern LLM era began is usually traced to the 2017 Google paper "Attention is All You Need" that introduced the transformer architecture. OpenAI's GPT-3 in 2020 demonstrated shocking emergent capabilities at scale, and ChatGPT's release in November 2022 made LLMs a global cultural moment.
+
+**Where** LLMs are deployed covers almost every industry today — coding assistants (GitHub Copilot), medical note summarization, legal document review, tutoring systems, customer service bots, scientific literature analysis, and creative writing. If there's text involved in a workflow, there's likely an LLM use case.
+
+**How** they work at a high level: raw text is broken into tokens → fed through dozens of transformer layers → each layer uses self-attention to figure out which words relate to which → the model outputs a probability distribution over the next token → repeat. Training means doing this billions of times on massive datasets and adjusting the parameters to minimize prediction error.
+
+**Who** builds them is a competitive landscape: Anthropic (me — Claude), OpenAI (GPT-4, ChatGPT), Google (Gemini), Meta (open-source Llama models), Mistral AI, and many academic research groups. The field moves so fast that the rankings shift every few months.
+
+**Stages of LLM**
+check the diagram Agentic_AI/2.LLM_concept/llm_learning_roadmap.svg
+
+**Layer 1** — Foundations is where everyone should start. You need a working understanding of linear algebra (vectors and matrix multiplication are everywhere in LLMs), calculus (specifically how gradients work for backpropagation), and Python with libraries like PyTorch and NumPy. If you're comfortable with basic ML concepts (loss functions, training loops), you're ready to move up.
+
+**Layer 2** — Core Architecture is the heart of LLM understanding. The transformer architecture — invented in the 2017 "Attention is All You Need" paper — is what powers GPT, Claude, Gemini, and virtually every major model. Key concepts here are self-attention (how tokens relate to each other), positional encodings, and how pre-training on massive text corpora teaches a model to predict the next token.
+
+**Layer 3** — Fine-tuning & Alignment is what turns a raw pre-trained model into a helpful assistant. Supervised Fine-Tuning (SFT) teaches it to follow instructions. RLHF (Reinforcement Learning from Human Feedback) aligns it with human preferences. And efficient techniques like LoRA let you fine-tune large models on consumer hardware.
+
+**Layer 4** — Applied LLMs is where you start building real things. Prompt engineering, using APIs, building RAG (Retrieval-Augmented Generation) pipelines, and creating AI agents are the most in-demand practical skills right now.
+
