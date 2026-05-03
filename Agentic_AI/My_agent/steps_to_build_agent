@@ -1,0 +1,15 @@
+**Step 1 — Define the goal**
+ This is the most skipped and most important step. A focused agent (e.g. "summarize research papers") will always outperform a vague one ("help with everything"). Nail the goal before writing a single line of code.
+**Step 2 — Choose your LLM.**
+ The model is your agent's brain. For anything that involves tool use or decision-making, you need a model with strong reasoning and native tool/function calling. Claude Sonnet is a great starting point.
+**Step 3 — Write the system prompt**
+ Think of this as writing a job description. Tell the agent its role, its rules, what tools it has, and how it should handle uncertainty. This single file will determine 70% of your agent's behavior.
+**Step 4 — Define tools.**
+ Tools are how your agent interacts with the world beyond text generation — web search, file reading, API calls, database writes. Each tool needs a clear description so the LLM knows when and how to use it.
+**Step 5 — Build the agent loop.**
+ This is the heartbeat of the agent: send message → LLM responds → if it wants a tool, run it and feed the result back → repeat until done. This loop is where the "agentic" behavior actually happens.
+**Step 6 — Add memory.**
+ Without memory management, your agent forgets everything between calls. Short-term memory keeps the conversation flowing; long-term memory (using vector databases) lets agents remember facts across sessions.
+**Step 7 — Test and evaluate.**
+ Agents fail in surprising and creative ways. Build an eval set, add logging to every decision the agent makes, and iterate. A well-tested agent with 7 capabilities beats an untested one claiming 20.
+Click through each step in the widget above for the code snippets, and hit "Ask Claude more" on any step to go deeper!

@@ -1,0 +1,56 @@
+Alright — this is the full layman's guide, built around one central idea: **an LLM is like a very well-read person who lives in a room with no windows, no memory between visits, and can only communicate by writing notes.** Everything follows from that metaphor.
+
+We'll go through 6 concepts, each with a visual. By the end you'll have a complete mental model.
+
+---
+
+## Concept 1: What even is an LLM?
+
+Imagine you took every book, website, article, code repo, and forum post ever written — billions of pages — and you had a student read all of it. Not just skim it, but truly absorb it, to the point where they could predict what word comes next in almost any sentence.
+
+Now imagine that student got so good at predicting the next word, that by doing it over and over again, they started producing sentences that made complete sense. Then paragraphs. Then essays. Then code. That student is an LLM.
+
+It was never "taught" facts directly. It learned patterns — and from patterns, it learned meaning.---
+
+## Concept 2: Tokens — the LLM doesn't read words, it reads chunks
+
+Before the model can process anything, your text gets chopped into **tokens**. Think of tokens like syllable-sized Lego bricks. "unhappiness" might become 3 bricks: `un` + `happi` + `ness`. A space before a word is often its own brick. Punctuation is its own brick.
+
+Why does this matter for agent builders? Because your **context window** — the total amount of text the model can "see" at one time — is measured in tokens, not words. When your agent is running a long task, injecting tool results, maintaining conversation history, and reading documents, all of that eats into a token budget. Run out, and the model starts "forgetting" earlier parts of the conversation.---
+
+## Concept 3: The model has no memory — it only sees what's in the room
+
+This is the most important concept for agent builders and the one that surprises people the most.
+
+Every time you send a message to an LLM, it's as if the model just woke up for the first time. It has no memory of yesterday's conversation, no memory of an hour ago. It only knows what you put in front of it right now — the "context window."
+
+When you chat with ChatGPT and it "remembers" what you said earlier, that's not the model having memory. That's the app secretly copying your entire conversation history and re-sending it to the model every single time. The model sees it fresh, like reading a transcript.
+
+For your agent, this means one crucial thing: **your code is the memory system.** You decide what to save, what to inject back in, and what to leave out.---
+
+## Concept 4: The 4 roles — how you structure a conversation
+
+Every message in an LLM conversation has a **role**. Think of it like a screenplay — each line is tagged with who's speaking. The model uses these roles to understand the context.---![flow diagram](image-2.png)
+
+## Concept 5: Temperature — how "creative" vs "precise" the model is
+
+When the model picks the next word, it doesn't always just pick the most likely one. There's a dial called **temperature** that controls how adventurous it is.
+
+At temperature 0, it always picks the most probable word. Every time you run the same prompt, you get the same output. Completely predictable. This is what you want for tool calls and structured data — you need the model to reliably output valid JSON, not improvise.
+
+At temperature 1+, it starts sampling from lower-probability words too. More creative, more surprising, more varied — but also more likely to go off the rails.---![deterministic](image-1.png)
+
+## Concept 6: How an agent actually works — the full loop
+
+Now put it all together. An "AI agent" is not magic — it's just a **loop your code runs**, where the LLM is one step inside that loop. Here's the complete picture:---
+![steps details](image.png)
+
+## The complete picture in plain English
+
+Here's the whole thing in one paragraph:
+
+An LLM is a pattern machine trained on enormous amounts of text, so good at predicting the next word that it developed the ability to reason and write coherently. It operates entirely on what you put in front of it right now — no memory, no internet access, no tools. It reads a structured list of messages (system, user, assistant, tool), processes all of it as tokens, and outputs the most likely continuation. When you build an agent, you write a loop: you package up the conversation history, call the API, check if the model wants to use a tool, run that tool yourself, inject the result back in, and call the model again — repeating until it gives a final answer. Temperature controls how creative vs precise the model is, and your context window is the finite "desk" it can work on at any moment.
+
+Everything in AI agent building — memory systems, RAG, multi-agent orchestration, tool use — is just clever engineering around these fundamentals. Once you've felt them in your hands, the rest follows naturally.
+
+Want to move on to the next topic — **prompt engineering** (how to get the model to do exactly what you want) or **tool use / function calling** (making the agent actually do things in the world)?
